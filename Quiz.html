@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title> Quiz </title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ <header>
+	<h1>Nike Self-Assessment Quiz</h1>
+	<nav>
+      <ul class="menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="early years.html">Early Years</a></li>
+        <li><a href="inovations.html">Innovations</a></li>
+        <li><a href="succsess.html">Key Concepts</a></li>
+		<li><a href="Quiz.html">Quiz</a></li>
+        <li><a href="refrences.html">References</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+<form id="quizForm">
+
+    <!-- Fill in the blank -->
+    <div class="question">
+        <p>1. Nike was originally founded as ______ Sports.</p>
+        <input type="text" id="q1">
+    </div>
+
+    <!-- Multiple Choice -->
+    <div class="question">
+        <p>2. Who co-founded Nike?</p>
+        <input type="radio" name="q2" value="Phil Knight"> Phil Knight<br>
+        <input type="radio" name="q2" value="Elon Musk"> Elon Musk<br>
+        <input type="radio" name="q2" value="Steve Jobs"> Steve Jobs
+    </div>
+
+    <div class="question">
+        <p>3. What inspired the name "Nike"?</p>
+        <input type="radio" name="q3" value="Roman god of war"> Roman god of war<br>
+        <input type="radio" name="q3" value="Greek goddess of victory"> Greek goddess of victory<br>
+        <input type="radio" name="q3" value="Famous athlete"> Famous athlete
+    </div>
+
+    <div class="question">
+        <p>4. What technology did Nike introduce in 1979?</p>
+        <input type="radio" name="q4" value="Flyknit"> Flyknit<br>
+        <input type="radio" name="q4" value="Nike Air"> Nike Air<br>
+        <input type="radio" name="q4" value="Nike By You"> Nike By You
+    </div>
+
+    <!-- Multi-selection -->
+    <div class="question">
+        <p>5. Which are key factors in Nike’s success? (Select all that apply)</p>
+        <input type="checkbox" name="q5" value="Marketing Innovation"> Marketing Innovation<br>
+        <input type="checkbox" name="q5" value="Product Design"> Product Design<br>
+        <input type="checkbox" name="q5" value="Random Luck"> Random Luck<br>
+        <input type="checkbox" name="q5" value="Globalization"> Globalization
+    </div>
+
+    <button type="button" onclick="submitQuiz()">Submit</button>
+    <button type="button" onclick="resetQuiz()">Reset</button>
+
+</form>
+
+<div id="results"></div>
+<script src="quiz.js"></script>
+
+</body>
+</html>
